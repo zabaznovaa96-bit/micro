@@ -1,0 +1,619 @@
+    <div class="hidden sm:flex items-center gap-2 text-xs text-slate-400">
+      <i class="fa-regular fa-clock" aria-hidden="true"></i>
+      <span>3–7 минут</span>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 min-h-0 px-4 sm:px-8 py-5 sm:py-7 overflow-y-auto">
+    <!-- Cover Step -->
+    <section
+      id="step-cover"
+      class="step-visible flex flex-col lg:flex-row gap-6 lg:gap-10 items-center justify-between"
+      aria-label="Стартовый экран микроурока"
+    >
+      <article class="w-full lg:w-1/2 flex flex-col gap-4">
+        <header>
+          <p class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-orange-300 bg-slate-900/60 border border-orange-400/30 rounded-full px-3 py-1 mb-3">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            Микроурок • 5 параметров
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-50 mb-2">
+            Микроурок: Как подобрать диски на автомобиль
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300">
+            За несколько минут разберёмся, какие параметры дисков важны
+            и как не промахнуться при покупке.
+          </p>
+        </header>
+
+        <ul class="mt-3 space-y-2 text-sm text-slate-200">
+          <li class="flex gap-2">
+            <span class="text-orange-400 mt-[2px]">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            </span>
+            <span>Поймёшь, что означают R, J, ET, PCD и DIA.</span>
+          </li>
+          <li class="flex gap-2">
+            <span class="text-orange-400 mt-[2px]">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            </span>
+            <span>Сможешь самостоятельно оценить, подходят ли диски под твой авто.</span>
+          </li>
+          <li class="flex gap-2">
+            <span class="text-orange-400 mt-[2px]">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            </span>
+            <span>Получишь чек-лист для покупки и мини-подбор по своей модели.</span>
+          </li>
+        </ul>
+
+        <div class="mt-5 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <button
+            id="btn-start"
+            class="btn-primary inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm sm:text-base font-semibold shadow-lg shadow-orange-500/25 border border-orange-400/80"
+            type="button"
+          >
+            Начать обучение
+            <span class="ml-2 text-xs">
+              <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+            </span>
+          </button>
+          <button
+            id="btn-continue"
+            class="btn-secondary inline-flex items-center justify-center px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium border border-slate-600/80"
+            type="button"
+          >
+            Продолжить с того места
+          </button>
+        </div>
+
+        <p id="progress-note" class="mt-1 text-xs text-slate-400">
+          Прогресс сохраняется в этом браузере.
+        </p>
+      </article>
+
+      <!-- Illustration (instead of external image URL) -->
+      <aside class="w-full lg:w-1/2" aria-hidden="true">
+        <div class="relative rounded-3xl bg-gradient-to-tr from-slate-900 to-slate-800 border border-slate-700 px-4 sm:px-6 py-5 sm:py-7 overflow-hidden">
+          <div class="absolute inset-0 pointer-events-none opacity-50">
+            <div class="absolute -right-14 -top-16 w-64 h-64 rounded-full border border-slate-700/70"></div>
+            <div class="absolute -left-16 bottom-0 w-52 h-52 rounded-full border border-slate-800"></div>
+          </div>
+          <div class="relative flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2 text-xs text-slate-300">
+                <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-slate-900 border border-slate-700 text-orange-400">
+                  <i class="fa-solid fa-car-side" aria-hidden="true"></i>
+                </span>
+                <span>Hyundai Tucson, Kia Sportage, VW Golf и др.</span>
+              </div>
+              <span class="inline-flex items-center gap-1 text-[11px] uppercase tracking-[0.18em] text-slate-400">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                Практика внутри
+              </span>
+            </div>
+
+            <div class="car-illustration mt-1">
+              <div class="car-body"></div>
+              <div class="car-roof"></div>
+              <div class="car-window"></div>
+              <div class="car-wheel car-wheel-back">
+                <div class="wheel-spokes"></div>
+              </div>
+              <div class="car-wheel car-wheel-front">
+                <div class="wheel-spokes"></div>
+              </div>
+            </div>
+
+            <div class="mt-3 grid grid-cols-3 gap-3 text-[11px] text-slate-300">
+              <div class="flex flex-col gap-1">
+                <span class="text-slate-400">PCD</span>
+                <span class="font-semibold text-slate-100">5×114.3</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-slate-400">DIA</span>
+                <span class="font-semibold text-slate-100">67.1 мм</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-slate-400">ET</span>
+                <span class="font-semibold text-slate-100">45–50</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Theory Step -->
+    <section
+      id="step-theory"
+      class="step-hidden"
+      aria-label="Теория по параметрам дисков"
+    >
+      <header class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-5">
+        <div>
+          <p class="text-xs uppercase tracking-[0.18em] text-slate-400 mb-1">
+            шаг 1 из 3
+          </p>
+          <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+            5 ключевых параметров дисков
+          </h2>
+          <p class="text-sm text-slate-300 mt-1">
+            Листай карточки и смотри, за что отвечает каждый параметр.
+          </p>
+        </div>
+        <div class="flex items-center gap-2 text-xs text-slate-400">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Используй ← → или Tab + Enter для навигации</span>
+        </div>
+      </header>
+
+      <article
+        class="relative card-surface rounded-2xl border border-slate-800 px-4 sm:px-6 py-4 sm:py-5 flex flex-col gap-4 min-h-[220px]"
+      >
+        <!-- Theory card content -->
+        <div class="flex items-start gap-3 sm:gap-4">
+          <div
+            class="flex-shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-center text-orange-400 text-sm sm:text-base font-semibold"
+            aria-hidden="true"
+          >
+            <span id="theory-step-number">1</span>/5
+          </div>
+          <div class="flex-1">
+            <h3 id="theory-title" class="text-lg sm:text-xl font-semibold text-slate-50">
+              Диаметр диска (R)
+            </h3>
+            <p id="theory-description" class="mt-1 text-sm sm:text-base text-slate-200">
+              Обозначается буквой R и числом: например, R16, R17. Это диаметр диска в дюймах.
+              Должен соответствовать рекомендованному размеру для твоего автомобиля.
+            </p>
+          </div>
+        </div>
+
+        <!-- Simplified visual schematic -->
+        <div class="mt-1 grid grid-cols-1 sm:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] gap-4 sm:gap-6 items-center">
+          <div class="flex items-center justify-center">
+            <!-- Simple rim schematic -->
+            <div class="relative w-40 max-w-full aspect-square rounded-full bg-slate-900 border-2 border-slate-600 flex items-center justify-center">
+              <div class="absolute inset-[10%] rounded-full border border-slate-700"></div>
+              <div class="absolute inset-[26%] rounded-full border border-slate-600"></div>
+              <div class="absolute inset-[40%] rounded-full border border-slate-700 bg-slate-900"></div>
+              <!-- Arrow for radius -->
+              <div class="absolute left-1/2 top-[10%] bottom-[40%] w-px bg-orange-400"></div>
+              <div class="absolute left-[49%] top-[8%] text-[10px] text-orange-300">
+                R
+              </div>
+            </div>
+          </div>
+          <div class="space-y-2 text-xs sm:text-sm text-slate-300">
+            <div class="flex items-center gap-2">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-slate-900 border border-slate-700 text-[11px] text-orange-400">
+                <i class="fa-solid fa-list-ol" aria-hidden="true"></i>
+              </span>
+              <p id="theory-extra" class="flex-1">
+                Пример записи: 7Jx17 ET45 5x114.3 DIA 67.1 — здесь <span class="font-semibold">17</span> это диаметр диска.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation for theory slider -->
+        <div class="mt-4 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <button
+              id="btn-theory-prev"
+              class="btn-secondary inline-flex items-center justify-center rounded-xl px-3 py-2 text-xs sm:text-sm font-medium border border-slate-700 disabled:opacity-40 disabled:cursor-not-allowed"
+              type="button"
+            >
+              <i class="fa-solid fa-arrow-left-long mr-1" aria-hidden="true"></i>
+              Назад
+            </button>
+            <button
+              id="btn-theory-next"
+              class="btn-primary inline-flex items-center justify-center rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold border border-orange-500"
+              type="button"
+            >
+              Далее
+              <i class="fa-solid fa-arrow-right-long ml-1" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="flex items-center gap-1.5" aria-label="Прогресс по теоретическим шагам">
+              <span class="progress-dot progress-dot-active" data-dot="0"></span>
+              <span class="progress-dot" data-dot="1"></span>
+              <span class="progress-dot" data-dot="2"></span>
+              <span class="progress-dot" data-dot="3"></span>
+              <span class="progress-dot" data-dot="4"></span>
+            </div>
+            <span class="text-xs text-slate-400 ml-1">
+              <span id="theory-index-label">1</span>/5
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Practice Step -->
+    <section
+      id="step-practice"
+      class="step-hidden mt-2"
+      aria-label="Практическое задание по подбору дисков"
+    >
+      <header class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-5">
+        <div>
+          <p class="text-xs uppercase tracking-[0.18em] text-slate-400 mb-1">
+            шаг 2 из 3
+          </p>
+          <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+            Проверь себя: подбери диски для Hyundai Tucson 2020
+          </h2>
+          <p class="text-sm text-slate-300 mt-1">
+            Основные параметры автомобиля:
+            <span class="font-semibold text-slate-100">PCD: 5×114.3</span>,
+            <span class="font-semibold text-slate-100">DIA: 67.1 мм</span>,
+            <span class="font-semibold text-slate-100">ET: 45–50</span>.
+          </p>
+        </div>
+        <div class="flex items-center gap-2 text-xs text-slate-400">
+          <i class="fa-regular fa-hand-pointer" aria-hidden="true"></i>
+          <span>Выбери один из трёх вариантов дисков</span>
+        </div>
+      </header>
+
+      <div class="grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1.2fr)] gap-5 items-start">
+        <!-- Car block -->
+        <article class="card-surface rounded-2xl border border-slate-800 px-4 sm:px-5 py-4 flex flex-col gap-3" aria-label="Автомобиль для подбора дисков">
+          <div class="flex items-center justify-between gap-3">
+            <div>
+              <p class="text-xs uppercase tracking-[0.16em] text-slate-400 mb-1">
+                автомобиль
+              </p>
+              <h3 class="text-base sm:text-lg font-semibold text-slate-50">
+                Hyundai Tucson (TL), 2020
+              </h3>
+            </div>
+            <span class="inline-flex items-center gap-1 text-xs text-emerald-400">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              Параметры заданы
+            </span>
+          </div>
+
+          <div class="car-illustration mt-2" aria-hidden="true">
+            <div class="car-body"></div>
+            <div class="car-roof"></div>
+            <div class="car-window"></div>
+            <div class="car-wheel car-wheel-back">
+              <div class="wheel-spokes"></div>
+            </div>
+            <div class="car-wheel car-wheel-front">
+              <div class="wheel-spokes"></div>
+            </div>
+          </div>
+
+          <div class="mt-3 grid grid-cols-3 gap-3 text-xs sm:text-sm text-slate-300">
+            <div>
+              <p class="text-slate-400">PCD</p>
+              <p class="font-semibold text-slate-100">5×114.3</p>
+            </div>
+            <div>
+              <p class="text-slate-400">DIA</p>
+              <p class="font-semibold text-slate-100">67.1 мм</p>
+            </div>
+            <div>
+              <p class="text-slate-400">ET</p>
+              <p class="font-semibold text-slate-100">45–50</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Options block -->
+        <article class="card-surface rounded-2xl border border-slate-800 px-4 sm:px-5 py-4 flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-3">
+            <h3 class="text-sm sm:text-base font-semibold text-slate-50">
+              Какой комплект дисков подойдёт?
+            </h3>
+            <p class="text-xs text-slate-400">
+              Подсказка: смотри на PCD, DIA и ET
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-3 sm:gap-4">
+            <!-- Option 1 (wrong PCD) -->
+            <button
+              class="disk-option group card-surface rounded-2xl border border-slate-700 px-3 py-3 flex flex-col items-stretch text-left text-xs sm:text-sm"
+              type="button"
+              data-option="1"
+              aria-label="Вариант дисков 1"
+            >
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-slate-900 border border-slate-600 text-[11px] text-slate-200">
+                  1
+                </span>
+                <span class="text-[11px] text-slate-400">
+                  Лёгкий «перекос»
+                </span>
+              </div>
+              <div class="flex items-center justify-center mb-2">
+                <div class="relative w-14 h-14 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center">
+                  <div class="absolute inset-[18%] rounded-full border border-slate-600"></div>
+                  <div class="absolute inset-[40%] rounded-full border border-slate-700 bg-slate-900"></div>
+                </div>
+              </div>
+              <ul class="space-y-0.5 text-slate-200">
+                <li><span class="text-slate-400">R:</span> 17</li>
+                <li><span class="text-slate-400">PCD:</span> 5×112</li>
+                <li><span class="text-slate-400">DIA:</span> 66.6 мм</li>
+                <li><span class="text-slate-400">ET:</span> 40</li>
+              </ul>
+            </button>
+
+            <!-- Option 2 (correct) -->
+            <button
+              class="disk-option group card-surface rounded-2xl border border-slate-700 px-3 py-3 flex flex-col items-stretch text-left text-xs sm:text-sm"
+              type="button"
+              data-option="2"
+              aria-label="Вариант дисков 2"
+            >
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-slate-900 border border-slate-600 text-[11px] text-slate-200">
+                  2
+                </span>
+                <span class="text-[11px] text-emerald-400">
+                  Подходит
+                </span>
+              </div>
+              <div class="flex items-center justify-center mb-2">
+                <div class="relative w-14 h-14 rounded-full bg-slate-900 border border-emerald-500 flex items-center justify-center shadow-[0_0_0_1px_rgba(16,185,129,0.4)]">
+                  <div class="absolute inset-[18%] rounded-full border border-emerald-400/90"></div>
+                  <div class="absolute inset-[40%] rounded-full border border-emerald-500 bg-emerald-500/10"></div>
+                </div>
+              </div>
+              <ul class="space-y-0.5 text-slate-200">
+                <li><span class="text-slate-400">R:</span> 18</li>
+                <li><span class="text-slate-400">PCD:</span> 5×114.3</li>
+                <li><span class="text-slate-400">DIA:</span> 67.1 мм</li>
+                <li><span class="text-slate-400">ET:</span> 47</li>
+              </ul>
+            </button>
+
+            <!-- Option 3 (wrong ET) -->
+            <button
+              class="disk-option group card-surface rounded-2xl border border-slate-700 px-3 py-3 flex flex-col items-stretch text-left text-xs sm:text-sm"
+              type="button"
+              data-option="3"
+              aria-label="Вариант дисков 3"
+            >
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-slate-900 border border-slate-600 text-[11px] text-slate-200">
+                  3
+                </span>
+                <span class="text-[11px] text-slate-400">
+                  Сомнительный вылет
+                </span>
+              </div>
+              <div class="flex items-center justify-center mb-2">
+                <div class="relative w-14 h-14 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center">
+                  <div class="absolute inset-[18%] rounded-full border border-slate-600"></div>
+                  <div class="absolute inset-[42%] rounded-full border border-slate-700 bg-slate-900"></div>
+                </div>
+              </div>
+              <ul class="space-y-0.5 text-slate-200">
+                <li><span class="text-slate-400">R:</span> 18</li>
+                <li><span class="text-slate-400">PCD:</span> 5×114.3</li>
+                <li><span class="text-slate-400">DIA:</span> 67.1 мм</li>
+                <li><span class="text-slate-400">ET:</span> 20</li>
+              </ul>
+            </button>
+          </div>
+
+          <div
+            id="practice-feedback"
+            class="mt-2 text-xs sm:text-sm text-slate-200 min-h-[2.2rem]"
+            aria-live="polite"
+          ></div>
+
+          <div class="mt-2 flex items-center justify-between gap-3">
+            <button
+              id="btn-practice-back"
+              class="btn-secondary inline-flex items-center justify-center rounded-xl px-3 py-2 text-xs sm:text-sm font-medium border border-slate-700"
+              type="button"
+            >
+              <i class="fa-solid fa-arrow-left-long mr-1" aria-hidden="true"></i>
+              К теории
+            </button>
+
+            <button
+              id="btn-practice-next"
+              class="btn-primary inline-flex items-center justify-center rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold border border-orange-500 disabled:opacity-50 disabled:cursor-not-allowed"
+              type="button"
+              disabled
+            >
+              К итогам
+              <i class="fa-solid fa-flag-checkered ml-1" aria-hidden="true"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Final Step -->
+    <section
+      id="step-final"
+      class="step-hidden mt-2"
+      aria-label="Итоговый экран и чек-лист"
+    >
+      <header class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-5">
+        <div>
+          <p class="text-xs uppercase tracking-[0.18em] text-slate-400 mb-1">
+            шаг 3 из 3
+          </p>
+          <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+            Отлично! Ты освоил основы подбора
+          </h2>
+          <p class="text-sm text-slate-300 mt-1">
+            Сохрани чек-лист и примерные параметры для своего авто.
+          </p>
+        </div>
+        <div id="final-badge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-900/40 border border-emerald-500/60 text-xs text-emerald-200">
+          <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+          <span>Урок пройден</span>
+        </div>
+      </header>
+
+      <div class="grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1.1fr)] gap-5 items-start">
+        <!-- Checklist -->
+        <article class="card-surface rounded-2xl border border-slate-800 px-4 sm:px-5 py-4">
+          <header class="flex items-center justify-between gap-3 mb-3">
+            <div>
+              <h3 class="text-base sm:text-lg font-semibold text-slate-50">
+                Чек-лист перед покупкой дисков
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1">
+                Можно распечатать или просто сфотографировать.
+              </p>
+            </div>
+            <div class="hidden sm:flex flex-col items-end gap-1 text-[11px] text-slate-400">
+              <span class="inline-flex items-center gap-1">
+                <i class="fa-solid fa-print" aria-hidden="true"></i>
+                Распечатай со страницы
+              </span>
+              <span class="inline-flex items-center gap-1">
+                <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+                Или сделай скрин
+              </span>
+            </div>
+          </header>
+
+          <ul class="mt-2 space-y-2 text-sm text-slate-200">
+            <li class="flex gap-2">
+              <span class="mt-1 text-orange-400">
+                <i class="fa-solid fa-1" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="font-semibold">Проверь размерность, указанную в мануале</p>
+                <p class="text-slate-300 text-xs sm:text-sm">
+                  Сверься с руководством по эксплуатации или табличкой на стойке двери:
+                  там указаны рекомендованные размеры шин и дисков.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-2">
+              <span class="mt-1 text-orange-400">
+                <i class="fa-solid fa-2" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="font-semibold">Сопоставь PCD и количество крепёжных отверстий</p>
+                <p class="text-slate-300 text-xs sm:text-sm">
+                  Количество отверстий и диаметр окружности (например, 5×114.3) должны совпадать
+                  с параметрами ступицы.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-2">
+              <span class="mt-1 text-orange-400">
+                <i class="fa-solid fa-3" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="font-semibold">Проверь DIA (диаметр центрального отверстия)</p>
+                <p class="text-slate-300 text-xs sm:text-sm">
+                  Идеально, если DIA диска совпадает с DIA ступицы. Если больше — нужны
+                  качественные проставочные кольца.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-2">
+              <span class="mt-1 text-orange-400">
+                <i class="fa-solid fa-4" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="font-semibold">Оцени вылет (ET)</p>
+                <p class="text-slate-300 text-xs sm:text-sm">
+                  Вылет должен быть близок к штатному. Сильное отклонение может привести
+                  к зацепам за арки и нагрузке на подвеску.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-2">
+              <span class="mt-1 text-orange-400">
+                <i class="fa-solid fa-5" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="font-semibold">Выбери ширину и диаметр под свои задачи</p>
+                <p class="text-slate-300 text-xs sm:text-sm">
+                  Более широкий и большой диаметр — красивее и жёстче, меньший диаметр —
+                  комфортнее. Держись в пределах, рекомендованных производителем.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Personal parameters -->
+        <article class="card-surface rounded-2xl border border-slate-800 px-4 sm:px-5 py-4">
+          <header class="mb-3">
+            <h3 class="text-base sm:text-lg font-semibold text-slate-50">
+              Получить примерные параметры для своего авто
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">
+              Введи марку и модель — мы покажем пример и напомним
+              свериться с официальными данными.
+            </p>
+          </header>
+
+          <form id="personal-form" class="space-y-3" aria-label="Форма подбора по своей модели">
+            <div class="flex flex-col gap-1">
+              <label
+                for="input-car"
+                class="text-xs sm:text-sm font-medium text-slate-200"
+              >
+                Марка и модель автомобиля
+              </label>
+              <input
+                id="input-car"
+                name="input-car"
+                type="text"
+                required
+                placeholder="Например: Kia Sportage 2015"
+                class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
+                aria-required="true"
+              />
+            </div>
+
+            <button
+              id="btn-personal"
+              class="btn-primary inline-flex items-center justify-center w-full rounded-xl px-4 py-2.5 text-sm font-semibold border border-orange-500"
+              type="submit"
+            >
+              Получить мои параметры
+              <i class="fa-solid fa-magnifying-glass ml-2" aria-hidden="true"></i>
+            </button>
+          </form>
+
+          <div
+            id="personal-result"
+            class="mt-3 text-xs sm:text-sm text-slate-200 min-h-[3.2rem]"
+            aria-live="polite"
+          ></div>
+
+          <p class="mt-2 text-[11px] text-slate-500">
+            Важно: точные параметры всегда уточняй по VIN, в мануале или у официального
+            производителя. Этот блок — только обучающий пример.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="px-5 sm:px-8 py-3 border-t border-slate-800 flex items-center justify-between gap-3 text-[11px] sm:text-xs text-slate-500">
+    <div class="flex items-center gap-2">
+      <span class="w-1.5 h-1.5 rounded-full bg-orange-400"></span>
+      <span id="footer-progress-text">Экран 1 из 3 • Старт</span>
+    </div>
+    <div class="flex items-center gap-1">
+      <i class="fa-solid fa-keyboard" aria-hidden="true"></i>
+      <span>Навигация с клавиатуры поддерживается</span>
+    </div>
+  </footer>
+</div>
